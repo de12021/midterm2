@@ -1,0 +1,29 @@
+.user-card {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background: rgb(252, 234, 248);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+  }
+  
+  .user-card__image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+  }
+  
+  .user-card__info {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .user-card__name {
+    margin: 0;
+  }
+  
+  .user-card__text {
+    margin: 0;
+    color: #555;
+  }

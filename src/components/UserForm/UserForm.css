@@ -1,0 +1,26 @@
+.user-form {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+  }
+  
+  .user-form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 5px;
+  }
+  
+  .user-form button {
+    width: 100%;
+    padding: 10px;
+    background: rgb(245, 107, 238);
+    color: white;
+    border: none;
+  }
+  
+  .error {
+    color: red;
+    font-size: 12px;
+  }
